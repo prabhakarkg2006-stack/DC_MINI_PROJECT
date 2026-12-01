@@ -235,8 +235,7 @@ The following areas are intended for project verification:
 - More detailed performance monitoring
 
 ## Author
-
-**Name:** Your Name  
+  
 **Department:** Computer Science and Engineering  
 **Course:** Distributed Computing  
 **Project:** Distributed Load Balancing System
