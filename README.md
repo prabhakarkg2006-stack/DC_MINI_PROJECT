@@ -1,4 +1,4 @@
-# Distributed Load Balancing System
+# Load Master: Distributed Systems
 
 A web-based Distributed Load Balancing System that distributes incoming client requests across multiple worker servers using the **Round Robin algorithm**. The system provides a dashboard to monitor server status, manage worker servers, and view request statistics.
 
